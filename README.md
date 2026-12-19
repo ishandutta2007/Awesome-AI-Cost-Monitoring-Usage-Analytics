@@ -175,6 +175,10 @@ Each project includes a live GitHub Stars_Count badge linked directly to its sta
     Web-based real-time dashboard for monitoring Claude Code sub-agent sessions, tool invocations, and token expenditure.
     * *License*: MIT | *Language*: TypeScript / Python
 
+25. **[ai-panel (`ai-dashboad/ai-panel`)](https://github.com/ai-dashboad/ai-panel)** [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+    MIT-licensed, self-hosted AI API gateway and token relay written in Go and React. Meters token usage per customer key, holds a prepaid balance before each request, and settles actual usage, with per-model and per-group pricing and RPM/TPM rate limits.
+    * *License*: MIT | *Language*: Go / React
+
 ---
 
 ### ⚡ Specialized Coding-Agent & CLI Monitors
